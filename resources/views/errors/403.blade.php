@@ -1,0 +1,1 @@
+<x-layouts.guest title="Akses ditolak"><h1 class="text-3xl font-bold">Akses ditolak</h1><p class="mt-3 text-sm leading-6 text-muted">Akun Anda tidak memiliki kewenangan untuk membuka halaman atau data ini.</p><a class="btn btn-primary mt-6" href="{{ auth()->check() ? route('dashboard') : route('login') }}">Kembali</a></x-layouts.guest>

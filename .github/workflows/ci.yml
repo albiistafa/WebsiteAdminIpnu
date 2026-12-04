@@ -1,0 +1,37 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18.0-alpine3.22
+        env:
+          POSTGRES_DB: app_test
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: test-password
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U app -d app_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.4' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '24', cache: npm }
+      - run: composer install --no-interaction --prefer-dist
+      - run: npm ci && npm run build
+      - run: composer audit
+      - run: npm audit --audit-level=high
+      - run: vendor/bin/pint --test
+      - run: find app bootstrap config database routes tests -name '*.php' -print0 | xargs -0 -n1 php -l
+      - run: php artisan test
+        env:
+          APP_KEY: base64:dGVzdC1rZXktdGhhdC1pcy1vbmx5LWZvci1jaQ==
+          DB_CONNECTION: pgsql
+          DB_HOST: 127.0.0.1
+          DB_PORT: 5432
+          DB_DATABASE: app_test
+          DB_USERNAME: app
+          DB_PASSWORD: test-password

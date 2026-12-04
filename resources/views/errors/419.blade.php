@@ -1,0 +1,1 @@
+<x-layouts.guest title="Sesi berakhir"><h1 class="text-3xl font-bold">Sesi Anda berakhir</h1><p class="mt-3 text-sm leading-6 text-muted">Halaman ini terlalu lama terbuka. Muat ulang, lalu isi dan kirim formulir sekali lagi.</p><a class="btn btn-primary mt-6" href="/">Muat ulang dari awal</a></x-layouts.guest>

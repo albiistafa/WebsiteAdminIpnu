@@ -1,0 +1,38 @@
+{
+  "public": [
+    {
+      "path": "/login",
+      "status": 200
+    },
+    {
+      "path": "/register",
+      "status": 200
+    },
+    {
+      "path": "/forgot-password",
+      "status": 200
+    },
+    {
+      "path": "/not-a-real-route",
+      "status": 404
+    }
+  ],
+  "permissions": [
+    {
+      "path": "/organizations/create",
+      "status": 403
+    },
+    {
+      "path": "/members/create",
+      "status": 403
+    },
+    {
+      "path": "/approvals/accounts",
+      "status": 403
+    }
+  ],
+  "errors": [],
+  "readonlyCreateHidden": true,
+  "logout": true,
+  "submitterPreserved": true
+}

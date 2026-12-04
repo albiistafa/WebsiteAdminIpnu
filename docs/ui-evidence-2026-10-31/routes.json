@@ -1,0 +1,398 @@
+{
+  "routes": [
+    {
+      "route": "/dashboard",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/organizations",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/members",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/periods",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/trainings",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/letters",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/documents",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/approvals/accounts",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/profile",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/profile/security",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/organizations/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/members/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/periods/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/trainings/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/letters/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/documents/create",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/organizations/01a190f9-7e72-7160-8874-3b87bee505e3/edit",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/members/01a190fa-f031-70c6-a71f-592f8fac1baa/edit",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/edit",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/management",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/edit",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/participants",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/edit",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/workflow",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/dispositions/01a190fa-f045-7177-a8cb-f619bb5413e3",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "route": "/dashboard",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/organizations",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/members",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/periods",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/trainings",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/letters",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/documents",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/approvals/accounts",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/profile",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/profile/security",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/organizations/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/members/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/periods/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/trainings/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/letters/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/documents/create",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/organizations/01a190f9-7e72-7160-8874-3b87bee505e3/edit",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/members/01a190fa-f031-70c6-a71f-592f8fac1baa/edit",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/edit",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/management",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/edit",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/participants",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/edit",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/workflow",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/dispositions/01a190fa-f045-7177-a8cb-f619bb5413e3",
+      "width": 768,
+      "status": 200
+    },
+    {
+      "route": "/dashboard",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/organizations",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/members",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/periods",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/trainings",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/letters",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/documents",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/approvals/accounts",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/profile",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/profile/security",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/organizations/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/members/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/periods/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/trainings/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/letters/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/documents/create",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/organizations/01a190f9-7e72-7160-8874-3b87bee505e3/edit",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/members/01a190fa-f031-70c6-a71f-592f8fac1baa/edit",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/edit",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/periods/01a190fa-f03c-72d1-9b8b-638151edcbf5/management",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/edit",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/trainings/01a190fa-f040-73cf-bae7-9599ee8bf0d4/participants",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/edit",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/letters/01a190fa-f042-7180-87dc-75b4f9392642/workflow",
+      "width": 1280,
+      "status": 200
+    },
+    {
+      "route": "/dispositions/01a190fa-f045-7177-a8cb-f619bb5413e3",
+      "width": 1280,
+      "status": 200
+    }
+  ],
+  "violations": [],
+  "overflow": [],
+  "errors": [],
+  "interactions": []
+}

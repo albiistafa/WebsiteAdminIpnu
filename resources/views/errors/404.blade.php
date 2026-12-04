@@ -1,0 +1,1 @@
+<x-layouts.guest title="Halaman tidak ditemukan"><h1 class="text-3xl font-bold">Halaman tidak ditemukan</h1><p class="mt-3 text-sm leading-6 text-muted">Alamat yang dibuka tidak tersedia atau sudah berubah.</p><a class="btn btn-primary mt-6" href="{{ auth()->check() ? route('dashboard') : route('login') }}">Kembali</a></x-layouts.guest>

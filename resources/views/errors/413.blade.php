@@ -1,0 +1,1 @@
+<x-layouts.guest title="File terlalu besar"><h1 class="text-3xl font-bold">File terlalu besar</h1><p class="mt-3 text-sm leading-6 text-muted">Gunakan PDF berukuran paling besar 10 MB, lalu unggah lagi.</p><a class="btn btn-primary mt-6" href="{{ auth()->check() ? route('dashboard') : route('login') }}">Kembali ke aplikasi</a></x-layouts.guest>

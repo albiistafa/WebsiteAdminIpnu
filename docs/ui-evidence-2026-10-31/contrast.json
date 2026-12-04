@@ -1,0 +1,205 @@
+[
+  {
+    "foreground": "#17211b",
+    "background": "#ffffff",
+    "ratio": 16.538,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#fbfaf6",
+    "ratio": 15.835,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#f8f9f6",
+    "ratio": 15.65,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#f6f7f4",
+    "ratio": 15.38,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#f8faf7",
+    "ratio": 15.757,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#f3f4f1",
+    "ratio": 14.98,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#17211b",
+    "background": "#f3f6f2",
+    "ratio": 15.18,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#ffffff",
+    "ratio": 5.565,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#fbfaf6",
+    "ratio": 5.328,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#f8f9f6",
+    "ratio": 5.266,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#f6f7f4",
+    "ratio": 5.175,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#f8faf7",
+    "ratio": 5.302,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#f3f4f1",
+    "ratio": 5.041,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#5f6b64",
+    "background": "#f3f6f2",
+    "ratio": 5.108,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#14532d",
+    "background": "#e9f4ec",
+    "ratio": 8.077,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#183b66",
+    "background": "#eaf0f7",
+    "ratio": 9.861,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#7a4b00",
+    "background": "#fff4d6",
+    "ratio": 6.762,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#9f2731",
+    "background": "#fdeced",
+    "ratio": 6.55,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#6d7770",
+    "background": "#ffffff",
+    "ratio": 4.643,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#14532d",
+    "ratio": 9.111,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#0f4324",
+    "ratio": 11.36,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#9f2731",
+    "ratio": 7.477,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#7f1f27",
+    "ratio": 9.87,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#dbe7df",
+    "background": "#14532d",
+    "ratio": 7.162,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#cce2d3",
+    "background": "#14532d",
+    "ratio": 6.676,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "#6b786f",
+    "background": "#ffffff",
+    "ratio": 4.624,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "foreground": "#6b786f",
+    "background": "#f8f9f6",
+    "ratio": 4.376,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "foreground": "#6b786f",
+    "background": "#e9f4ec",
+    "ratio": 4.099,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#14532d",
+    "ratio": 9.111,
+    "minimum": 3,
+    "pass": true
+  }
+]

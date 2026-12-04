@@ -1,0 +1,1 @@
+<x-layouts.guest title="Aplikasi belum tersedia"><h1 class="text-3xl font-bold">Aplikasi belum tersedia</h1><p class="mt-3 text-sm leading-6 text-muted">Kami sedang memperbaiki layanan. Coba buka kembali beberapa saat lagi.</p><a class="btn btn-primary mt-6" href="/">Coba lagi</a></x-layouts.guest>

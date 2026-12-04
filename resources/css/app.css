@@ -1,0 +1,120 @@
+@import 'tailwindcss';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --color-ink: #17211b; --color-muted: #5f6b64; --color-paper: #fbfaf6; --color-surface: #ffffff;
+    --color-line: #d9ded9; --color-green: #14532d; --color-green-soft: #e9f4ec;
+    --color-blue: #183b66; --color-blue-soft: #eaf0f7; --color-amber: #7a4b00;
+    --color-amber-soft: #fff4d6; --color-danger: #9f2731; --color-danger-soft: #fdeced;
+    --color-control: #6b786f; --color-placeholder: #6d7770;
+    --color-green-hover: #0f4324; --color-danger-hover: #7f1f27;
+    --color-control-hover: #f3f4f1; --color-choice-hover: #f3f6f2;
+    --color-filter-surface: #f8f9f6; --color-table-head: #f6f7f4;
+    --color-row-hover: #f8faf7; --color-disabled: #f1f2ef;
+}
+@layer base {
+    * { border-color: var(--color-line); }
+    html { background: var(--color-paper); }
+    body { @apply m-0 min-h-screen bg-paper font-sans text-ink antialiased; }
+    button:enabled, summary, select:enabled, input[type="radio"]:enabled, input[type="checkbox"]:enabled, label:has(input[type="checkbox"]:enabled) { cursor: pointer; }
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; overflow-wrap: anywhere; }
+    input, textarea { caret-color: var(--color-green); }
+    ::selection { background: var(--color-green); color: white; }
+    button, input, select, textarea, a, summary { @apply focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green; }
+    [x-cloak] { display: none !important; }
+    .navigation-surface :focus-visible { outline: 3px solid white; outline-offset: 2px; }
+}
+@layer components {
+    .btn { @apply inline-flex min-h-11 items-center justify-center rounded-xl border px-4 py-2 text-center text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+    .btn-primary { @apply border-green bg-green text-white hover:bg-green-hover; }
+    .btn-secondary { @apply border-control bg-white text-ink hover:bg-control-hover; }
+    .btn-danger { @apply border-danger bg-danger text-white hover:bg-danger-hover; }
+    .btn:active:not(:disabled) { @apply brightness-90; }
+    .data-table, [data-pagination] { font-variant-numeric: tabular-nums; }
+    .field { @apply mt-1 block min-h-11 w-full rounded-xl border border-control bg-white px-3 py-2 text-base text-ink placeholder:text-placeholder disabled:bg-disabled; }
+    .list-filter { @apply relative z-20 mb-5 rounded-2xl border border-line bg-white; }
+    .list-filter-search { @apply flex min-w-0 flex-wrap items-center gap-3 p-3 sm:flex-nowrap sm:p-4; }
+    .list-filter-search > svg { @apply ml-1 shrink-0 text-muted; }
+    .list-filter-search input { @apply min-h-11 min-w-0 flex-1 bg-transparent text-base text-ink placeholder:text-muted; }
+    .list-filter-search .btn { @apply w-full shrink-0 px-5 sm:w-auto; }
+    .list-filter-bottom { @apply flex flex-col gap-2 rounded-b-2xl border-t border-line bg-filter-surface px-3 py-2 sm:flex-row sm:items-center sm:px-4; }
+    .list-filter-heading { @apply shrink-0 text-sm font-semibold text-muted sm:mr-2; }
+    .list-filter-controls { @apply flex min-w-0 flex-wrap items-center gap-2; }
+    .filter-menu { @apply relative min-w-0; }
+    .filter-menu-trigger { @apply flex min-h-11 min-w-[112px] cursor-pointer list-none items-center justify-between gap-3 rounded-xl border border-control bg-white px-3 py-1.5 text-sm text-ink hover:bg-choice-hover; max-width: min(260px, calc(100vw - 2rem)); }
+    .filter-menu-trigger::-webkit-details-marker { display: none; }
+    .filter-menu-trigger > svg { @apply shrink-0 text-muted; }
+    .filter-menu[open] .filter-menu-trigger > svg { transform: rotate(180deg); }
+    .filter-menu-active { @apply border-green bg-green-soft; }
+    .filter-menu-copy { @apply flex min-w-0 flex-col leading-tight; }
+    .filter-menu-label { @apply text-xs font-medium text-muted; }
+    .filter-menu-value { @apply truncate font-semibold; }
+    .filter-menu-options { @apply absolute left-0 top-full z-30 mt-1 w-max min-w-full overflow-y-auto rounded-xl border border-control bg-white p-1 shadow-lg; max-height: min(16rem, 35dvh); max-width: min(280px, calc(100vw - 2rem)); }
+    .filter-choice { @apply flex min-h-11 cursor-pointer items-center gap-3 rounded-lg px-3 py-2 text-sm text-ink hover:bg-choice-hover; }
+    .filter-choice:has(input:checked) { @apply bg-green-soft font-semibold text-green; }
+    .filter-choice:has(input:focus-visible) { @apply outline-3 outline-offset-[-2px] outline-green; }
+    .filter-choice input { @apply size-4 shrink-0 accent-green; }
+    .filter-reset { @apply inline-flex min-h-11 items-center px-2 text-sm font-semibold text-green underline underline-offset-2; }
+    .list-filter-controls .filter-menu:nth-child(2) .filter-menu-options { left: auto; right: 0; }
+    .label { @apply block text-sm font-semibold text-ink; }
+    .hint { @apply mt-1 text-sm text-muted; } .error { @apply mt-1 text-sm font-medium text-danger; }
+    .panel { @apply min-w-0 rounded-2xl border border-line bg-surface; }
+    .page-head { @apply mb-5 flex flex-col gap-4 border-b border-line pb-5 sm:flex-row sm:items-start sm:justify-between; }
+    .page-head > :first-child { @apply min-w-0; }
+    .page-head > .btn { @apply shrink-0 self-start; }
+    .page-title { @apply text-[1.65rem] leading-tight font-bold tracking-[-0.025em] text-ink sm:text-[1.85rem]; }
+    .page-copy { @apply mt-2 max-w-2xl text-sm leading-6 text-muted; }
+    .badge { @apply inline-flex items-center rounded-lg px-2.5 py-1 text-xs leading-5 font-semibold; }
+    .badge-green { @apply bg-green-soft text-green; } .badge-blue { @apply bg-blue-soft text-blue; }
+    .badge-amber { @apply bg-amber-soft text-amber; } .badge-red { @apply bg-danger-soft text-danger; }
+    .data-table { @apply min-w-[700px] w-full text-left text-sm; }
+    .data-table th { @apply border-b bg-table-head px-4 py-3 font-semibold text-muted; }
+    .data-table td { @apply border-b px-4 py-3 align-middle leading-5; } .data-table tr:last-child td { @apply border-b-0; }
+    .data-table tbody tr:hover, .data-table tbody tr:focus-within { @apply bg-row-hover; }
+    .data-table td:last-child { @apply whitespace-nowrap; }
+    .table-scroll { max-height: 70dvh; overscroll-behavior: contain; @apply overflow-auto; }
+    .table-scroll .data-table thead { @apply sticky top-0 z-10; }
+    .nav-link { @apply flex min-h-11 items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-[#dbe7df] hover:bg-white/10 hover:text-white; }
+    .nav-link-active { @apply bg-white text-green hover:bg-white hover:text-green; }
+    .mobile-card { @apply border-b border-line p-4 last:border-b-0; }
+    .mobile-card > div:first-child { @apply flex-wrap items-start; }
+    .mobile-card p { @apply break-words; }
+    .dashboard-work > .panel { @apply flex flex-col; }
+    .dashboard-work .work-list { @apply flex flex-1 flex-col; }
+    .dashboard-work .empty-state { @apply my-auto; }
+    .dashboard-card-head { @apply flex min-h-[68px] flex-wrap items-center border-b px-4 py-3 sm:px-5; }
+    .work-list { @apply divide-y divide-line; }
+    .work-item { @apply flex min-w-0 flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-5 sm:px-5; }
+    .work-item > div { @apply min-w-0; }
+    .work-item .action-link { @apply shrink-0 self-start sm:self-auto; }
+    .action-link { @apply inline-flex min-h-11 items-center font-semibold text-green underline underline-offset-2; }
+    .text-link { @apply inline-flex min-h-11 items-center font-semibold text-green underline underline-offset-2; }
+    nav[role="navigation"] a { @apply min-h-11 min-w-11; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn { transition: none; }
+}
+
+@layer components {
+    .delete-trigger { @apply inline-flex min-h-11 items-center justify-center px-2 text-sm font-semibold text-danger underline underline-offset-2; }
+    .delete-dialog { white-space: normal; @apply fixed inset-0 m-auto w-[min(32rem,calc(100vw-2rem))] max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-2xl border border-line bg-white p-5 text-left text-ink shadow-xl; }
+    .delete-dialog::backdrop { background: rgb(23 33 27 / 0.55); }
+    .delete-dialog-head { @apply flex items-center justify-between gap-4 border-b border-line pb-3; }
+    .delete-dialog-head h2 { @apply text-lg font-bold; }
+    .delete-close { @apply flex size-11 items-center justify-center rounded-xl text-2xl text-ink hover:bg-green-soft; }
+}
+
+@media (min-width: 768px) and (min-height: 600px) {
+    body.table-page { overflow: hidden; }
+    .table-page .app-shell, .table-page .app-workspace { height: 100dvh; min-height: 0; overflow: hidden; }
+    .table-page .app-workspace { display: flex; flex-direction: column; }
+    .table-page .app-workspace > header { flex: none; }
+    .table-page main { display: flex; flex: 1; min-height: 0; flex-direction: column; overflow: hidden; }
+    .table-page main > :not(.panel) { flex: none; }
+    .table-page main > .panel { display: flex; flex: 1; min-height: 0; flex-direction: column; }
+    .table-page main .table-scroll { flex: 1; min-height: 0; max-height: none; }
+}

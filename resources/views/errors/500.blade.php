@@ -1,0 +1,1 @@
+<x-layouts.guest title="Terjadi gangguan"><h1 class="text-3xl font-bold">Terjadi gangguan</h1><p class="mt-3 text-sm leading-6 text-muted">Permintaan belum dapat diproses. Coba kembali beberapa saat lagi.</p><a class="btn btn-primary mt-6" href="/">Kembali</a></x-layouts.guest>

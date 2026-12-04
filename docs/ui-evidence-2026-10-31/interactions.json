@@ -1,0 +1,21 @@
+{
+  "routes": [],
+  "violations": [],
+  "overflow": [],
+  "errors": [],
+  "interactions": [
+    "Drawer: open, focus, Tab loop both directions, Escape, resize recovery",
+    "Filter: Enter, Escape, auto-submit, reset, search no results",
+    "Delete dialog: open and Escape cancel",
+    "Loading label, aria-busy, duplicate submit event cancelled (navigation prevented by test)"
+  ],
+  "focus": {
+    "color": "rgb(255, 255, 255)",
+    "width": "3px"
+  },
+  "zoom": {
+    "zoom": "2",
+    "width": 640,
+    "scroll": 640
+  }
+}

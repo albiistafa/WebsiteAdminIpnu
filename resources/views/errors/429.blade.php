@@ -1,0 +1,1 @@
+<x-layouts.guest title="Terlalu banyak percobaan"><h1 class="text-3xl font-bold">Terlalu banyak percobaan</h1><p class="mt-3 text-sm leading-6 text-muted">Tunggu beberapa menit sebelum mencoba lagi.</p><a class="btn btn-primary mt-6" href="/">Kembali</a></x-layouts.guest>
